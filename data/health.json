@@ -20,6 +20,11 @@
    "failures": 5,
    "first_failed": "2026-10-21"
   },
+  "http://cep.la/": {
+   "error": "timeout",
+   "failures": 1,
+   "first_failed": "2026-12-24"
+  },
   "http://data.deutschebahn.com/dataset/api-fahrplan": {
    "error": "network",
    "failures": 5,
@@ -104,6 +109,16 @@
    "error": "gone",
    "failures": 5,
    "first_failed": "2026-11-10"
+  },
+  "https://amiiboapi.com/": {
+   "error": "timeout",
+   "failures": 1,
+   "first_failed": "2026-12-24"
+  },
+  "https://annuaire.acquy.fr/api": {
+   "error": "timeout",
+   "failures": 1,
+   "first_failed": "2026-12-24"
   },
   "https://api-docs.pgamerx.com/": {
    "error": "dns",
@@ -205,6 +220,11 @@
    "failures": 5,
    "first_failed": "2026-10-21"
   },
+  "https://apis.map.kakao.com": {
+   "error": "timeout",
+   "failures": 1,
+   "first_failed": "2026-12-24"
+  },
   "https://apiv2.bitcoinaverage.com/": {
    "error": "timeout",
    "failures": 5,
@@ -217,12 +237,12 @@
   },
   "https://app.wealthnow.io/docs/introduction": {
    "error": "dns",
-   "failures": 2,
+   "failures": 3,
    "first_failed": "2026-12-22"
   },
   "https://askdatacenter.com/hub/openapi.json": {
    "error": "gone",
-   "failures": 3,
+   "failures": 4,
    "first_failed": "2026-12-21"
   },
   "https://asli-fun-fact-api.herokuapp.com/": {
@@ -232,7 +252,7 @@
   },
   "https://avaandmed.eesti.ee/instructions/opendata-dataset-api": {
    "error": "timeout",
-   "failures": 1,
+   "failures": 2,
    "first_failed": "2026-12-23"
   },
   "https://bitcoincharts.com/about/exchanges/": {
@@ -272,7 +292,7 @@
   },
   "https://cityalert.live/developers": {
    "error": "timeout",
-   "failures": 2,
+   "failures": 3,
    "first_failed": "2026-12-22"
   },
   "https://classify-web.herokuapp.com/#/api": {
@@ -311,7 +331,7 @@
    "first_failed": "2026-10-21"
   },
   "https://countapi.xyz": {
-   "error": "dns",
+   "error": "timeout",
    "failures": 5,
    "first_failed": "2026-10-21"
   },
@@ -330,15 +350,30 @@
    "failures": 5,
    "first_failed": "2026-12-03"
   },
+  "https://dadosabertos.camara.leg.br/swagger/api.html": {
+   "error": "timeout",
+   "failures": 1,
+   "first_failed": "2026-12-24"
+  },
   "https://dagpi.xyz": {
    "error": "dns",
    "failures": 5,
    "first_failed": "2026-11-23"
   },
+  "https://dane.gov.pl/en": {
+   "error": "timeout",
+   "failures": 1,
+   "first_failed": "2026-12-24"
+  },
   "https://data.covid19.go.id/public/api/prov.json": {
    "error": "dns",
    "failures": 5,
    "first_failed": "2026-10-21"
+  },
+  "https://data.covid19india.org/": {
+   "error": "timeout",
+   "failures": 1,
+   "first_failed": "2026-12-24"
   },
   "https://data.gov.lt/public/api/1": {
    "error": "error",
@@ -360,10 +395,20 @@
    "failures": 5,
    "first_failed": "2026-10-21"
   },
+  "https://data.public.lu": {
+   "error": "timeout",
+   "failures": 1,
+   "first_failed": "2026-12-24"
+  },
   "https://datos.gob.ar/": {
    "error": "error",
    "failures": 5,
    "first_failed": "2026-12-18"
+  },
+  "https://demo.totalshiftleft.ai/": {
+   "error": "timeout",
+   "failures": 1,
+   "first_failed": "2026-12-24"
   },
   "https://designer.mocky.io/": {
    "error": "tls",
@@ -425,6 +470,11 @@
    "failures": 5,
    "first_failed": "2026-10-21"
   },
+  "https://developers.kakao.com/": {
+   "error": "timeout",
+   "failures": 1,
+   "first_failed": "2026-12-24"
+  },
   "https://developers.supportivekoala.com/": {
    "error": "dns",
    "failures": 5,
@@ -442,7 +492,7 @@
   },
   "https://doc.cheap/docs": {
    "error": "error",
-   "failures": 4,
+   "failures": 5,
    "first_failed": "2026-12-20"
   },
   "https://docs.aviationapi.com": {
@@ -581,7 +631,7 @@
    "first_failed": "2026-10-21"
   },
   "https://hashable.space/pages/api/": {
-   "error": "tls",
+   "error": "timeout",
    "failures": 5,
    "first_failed": "2026-10-21"
   },
@@ -610,6 +660,11 @@
    "failures": 5,
    "first_failed": "2026-10-21"
   },
+  "https://inboxsink.com/docs": {
+   "error": "timeout",
+   "failures": 1,
+   "first_failed": "2026-12-24"
+  },
   "https://indianpincode.com/": {
    "error": "tls",
    "failures": 5,
@@ -620,6 +675,16 @@
    "failures": 5,
    "first_failed": "2026-10-21"
   },
+  "https://intel.degenscan.io/carry": {
+   "error": "timeout",
+   "failures": 1,
+   "first_failed": "2026-12-24"
+  },
+  "https://ip-api.com/docs": {
+   "error": "timeout",
+   "failures": 1,
+   "first_failed": "2026-12-24"
+  },
   "https://ipgeolocationapi.io/docs": {
    "error": "timeout",
    "failures": 5,
@@ -627,7 +692,7 @@
   },
   "https://irisnet.de/api/": {
    "error": "gone",
-   "failures": 2,
+   "failures": 3,
    "first_failed": "2026-12-22"
   },
   "https://itsthisforthat.com/api.php": {
@@ -672,7 +737,7 @@
   },
   "https://lucasfox.dev/odds/docs/": {
    "error": "gone",
-   "failures": 1,
+   "failures": 2,
    "first_failed": "2026-12-23"
   },
   "https://macaddress.io/api": {
@@ -700,10 +765,20 @@
    "failures": 5,
    "first_failed": "2026-12-18"
   },
+  "https://mycryptosignal.com/api/": {
+   "error": "timeout",
+   "failures": 1,
+   "first_failed": "2026-12-24"
+  },
   "https://mydreamthreads.xyz/dream-interpretation-api": {
    "error": "tls",
    "failures": 5,
    "first_failed": "2026-10-21"
+  },
+  "https://mypincode.live": {
+   "error": "timeout",
+   "failures": 1,
+   "first_failed": "2026-12-24"
   },
   "https://myttc.ca/developers": {
    "error": "error",
@@ -712,7 +787,7 @@
   },
   "https://nerdulator.com/api": {
    "error": "gone",
-   "failures": 4,
+   "failures": 5,
    "first_failed": "2026-12-20"
   },
   "https://new-kbbi-api.herokuapp.com/": {
@@ -751,14 +826,19 @@
    "first_failed": "2026-12-10"
   },
   "https://openbookrank.com/en/open-data": {
-   "error": "dns",
+   "error": "timeout",
    "failures": 5,
    "first_failed": "2026-12-17"
   },
   "https://opendata.rmv.de/site/start.html": {
    "error": "timeout",
-   "failures": 1,
+   "failures": 2,
    "first_failed": "2026-12-23"
+  },
+  "https://opentdb.com/api_config.php": {
+   "error": "timeout",
+   "failures": 1,
+   "first_failed": "2026-12-24"
   },
   "https://openvisionapi.com": {
    "error": "timeout",
@@ -782,7 +862,7 @@
   },
   "https://pandlens.nl/docs": {
    "error": "dns",
-   "failures": 4,
+   "failures": 5,
    "first_failed": "2026-12-20"
   },
   "https://pdffleet.com": {
@@ -800,6 +880,11 @@
    "failures": 5,
    "first_failed": "2026-10-21"
   },
+  "https://pipatlas.com/api-docs": {
+   "error": "timeout",
+   "failures": 1,
+   "first_failed": "2026-12-24"
+  },
   "https://pipedream.com/@pravin/http-api-for-latest-wuhan-coronavirus-data-2019-ncov-p_G6CLVM/readme": {
    "error": "error",
    "failures": 5,
@@ -809,6 +894,11 @@
    "error": "tls",
    "failures": 5,
    "first_failed": "2026-10-21"
+  },
+  "https://placebear.com/": {
+   "error": "timeout",
+   "failures": 1,
+   "first_failed": "2026-12-24"
   },
   "https://polymarket-kalshi.com/fee-schedule/": {
    "error": "dns",
@@ -841,7 +931,7 @@
    "first_failed": "2026-10-21"
   },
   "https://random-data-api.com": {
-   "error": "timeout",
+   "error": "dns",
    "failures": 5,
    "first_failed": "2026-10-21"
   },
@@ -875,10 +965,20 @@
    "failures": 5,
    "first_failed": "2026-10-21"
   },
+  "https://sololuck.io/api": {
+   "error": "timeout",
+   "failures": 1,
+   "first_failed": "2026-12-24"
+  },
   "https://solsigs.com/qrapi/": {
    "error": "gone",
    "failures": 5,
    "first_failed": "2026-10-21"
+  },
+  "https://sparepilot.com/developers": {
+   "error": "timeout",
+   "failures": 1,
+   "first_failed": "2026-12-24"
   },
   "https://spotsense.io/": {
    "error": "dns",
@@ -930,6 +1030,11 @@
    "failures": 5,
    "first_failed": "2026-10-21"
   },
+  "https://the-calendar.net/api/": {
+   "error": "timeout",
+   "failures": 1,
+   "first_failed": "2026-12-24"
+  },
   "https://thirds.ai/docs/api": {
    "error": "gone",
    "failures": 5,
@@ -965,10 +1070,20 @@
    "failures": 5,
    "first_failed": "2026-10-21"
   },
+  "https://vorodev.com/api/helloworld": {
+   "error": "timeout",
+   "failures": 1,
+   "first_failed": "2026-12-24"
+  },
   "https://voxodds.com/api": {
    "error": "gone",
    "failures": 5,
    "first_failed": "2026-11-02"
+  },
+  "https://vpsgrade.com/openapi.json": {
+   "error": "timeout",
+   "failures": 1,
+   "first_failed": "2026-12-24"
   },
   "https://waifu.im/docs": {
    "error": "gone",
@@ -977,11 +1092,11 @@
   },
   "https://waifu.pics/docs": {
    "error": "network",
-   "failures": 2,
+   "failures": 3,
    "first_failed": "2026-12-22"
   },
   "https://walltime.info/api.html": {
-   "error": "timeout",
+   "error": "dns",
    "failures": 5,
    "first_failed": "2026-10-21"
   },
@@ -1025,9 +1140,19 @@
    "failures": 5,
    "first_failed": "2026-10-21"
   },
+  "https://www.data.go.kr/": {
+   "error": "timeout",
+   "failures": 1,
+   "first_failed": "2026-12-24"
+  },
+  "https://www.data.gov.au/": {
+   "error": "error",
+   "failures": 1,
+   "first_failed": "2026-12-24"
+  },
   "https://www.deepcode.ai": {
    "error": "tls",
-   "failures": 2,
+   "failures": 3,
    "first_failed": "2026-12-22"
   },
   "https://www.digital.sncf.com/startup/api": {
@@ -1101,5 +1226,5 @@
    "first_failed": "2026-10-21"
   }
  },
- "last_run": "2026-12-23"
+ "last_run": "2026-12-24"
 }
